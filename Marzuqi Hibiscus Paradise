@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Presentation</title>
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #fafafa;
+    color: #333;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 50px;
+    background: rgba(0,0,0,0.4);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* SECTIONS */
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    margin-bottom: 20px;
+}
+
+/* CARD GRID */
+.grid {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 250px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card p {
+    padding: 10px;
+}
+
+/* BUTTON */
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #2d6a4f;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    background: #1b4332;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+    <h1>My Mock Presentation 🌿</h1>
+</div>
+
+<div class="section">
+    <h2>About My Project</h2>
+    <p>This project explores key ideas and real-world applications.</p>
+</div>
+
+<div class="section">
+    <h2>Key Highlights</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6">
+            <p>Idea 1 explained simply</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6">
+            <p>Idea 2 explained clearly</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9">
+            <p>Idea 3 explained visually</p>
+        </div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>Conclusion</h2>
+    <p>This project shows the importance of understanding the topic deeply.</p>
+    <button onclick="alert('Thanks for viewing!')">Finish</button>
+</div>
+
+<footer>
+    <p>Created by Fahmi</p>
+</footer>
+
+</body>
+</html>
